@@ -1,0 +1,48 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: cpu-hog
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: cpu-hog
+  template:
+    metadata:
+      labels:
+        app: cpu-hog
+    spec:
+      containers:
+        - name: hog
+          image: alpine:3.20
+          imagePullPolicy: IfNotPresent
+          command: ["sh", "-c", "sleep 300"]
+          resources:
+            requests:
+              cpu: "7"
+              memory: "32Mi"
+            limits:
+              cpu: "7"
+              memory: "64Mi"
+---
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: skills-pairs-cpu-pending
+spec:
+  backoffLimit: 0
+  template:
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: analyzer
+          image: skills-pairs:latest
+          imagePullPolicy: IfNotPresent
+          args: ["--mode", "reduce", "--total-parts", "4", "--endpoint", "http://rustfs:9000", "--bucket", "hh-lake"]
+          resources:
+            requests:
+              cpu: "4"
+              memory: "64Mi"
+            limits:
+              cpu: "4"
+              memory: "128Mi"

@@ -1,0 +1,69 @@
+apiVersion: scheduling.k8s.io/v1
+kind: PriorityClass
+metadata:
+  name: low-priority
+value: 100
+globalDefault: false
+preemptionPolicy: PreemptLowerPriority
+description: "Low priority class for background workloads"
+---
+apiVersion: scheduling.k8s.io/v1
+kind: PriorityClass
+metadata:
+  name: high-priority
+value: 1000000
+globalDefault: false
+preemptionPolicy: PreemptLowerPriority
+description: "High priority class capable of preempting low-priority pods"
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: low-priority-workers
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: low-priority-workers
+  template:
+    metadata:
+      labels:
+        app: low-priority-workers
+    spec:
+      priorityClassName: low-priority
+      terminationGracePeriodSeconds: 2
+      containers:
+        - name: worker
+          image: alpine:3.20
+          imagePullPolicy: IfNotPresent
+          command: ["sh", "-c", "sleep 300"]
+          resources:
+            requests:
+              cpu: "7"
+              memory: "32Mi"
+            limits:
+              cpu: "7"
+              memory: "64Mi"
+---
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: high-priority-job
+spec:
+  backoffLimit: 1
+  template:
+    spec:
+      priorityClassName: high-priority
+      restartPolicy: Never
+      containers:
+        - name: analyzer
+          image: skills-pairs:latest
+          imagePullPolicy: IfNotPresent
+          args: ["--mode", "reduce", "--total-parts", "4", "--endpoint", "http://rustfs:9000", "--bucket", "hh-lake", "--sleep-after", "20"]
+          resources:
+            requests:
+              cpu: "4"
+              memory: "64Mi"
+            limits:
+              cpu: "4"
+              memory: "128Mi"

@@ -1,0 +1,29 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: skills-pairs-tuned
+spec:
+  backoffLimit: 1
+  template:
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: analyzer
+          image: skills-pairs:latest
+          imagePullPolicy: IfNotPresent
+          args: ["--mode", "full", "--input-file", "/data/it_vacancies_2024.csv"]
+          resources:
+            requests:
+              cpu: "200m"
+              memory: "48Mi"
+            limits:
+              cpu: "1000m"
+              memory: "64Mi"
+          volumeMounts:
+            - name: data-vol
+              mountPath: /data
+              readOnly: true
+      volumes:
+        - name: data-vol
+          persistentVolumeClaim:
+            claimName: data-pvc

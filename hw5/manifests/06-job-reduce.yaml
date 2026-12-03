@@ -1,0 +1,29 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: skills-pairs-reduce
+spec:
+  backoffLimit: 2
+  template:
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: reducer
+          image: skills-pairs:latest
+          imagePullPolicy: IfNotPresent
+          args:
+            - "--mode"
+            - "reduce"
+            - "--total-parts"
+            - "4"
+            - "--endpoint"
+            - "http://rustfs:9000"
+            - "--bucket"
+            - "hh-lake"
+          resources:
+            requests:
+              cpu: "100m"
+              memory: "48Mi"
+            limits:
+              cpu: "500m"
+              memory: "96Mi"

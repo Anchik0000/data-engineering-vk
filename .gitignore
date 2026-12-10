@@ -6,3 +6,5 @@ it_vacancies_2024.csv
 *.aux
 *.out
 *.toc
+hw6/.venv/
+**/.ipynb_checkpoints/

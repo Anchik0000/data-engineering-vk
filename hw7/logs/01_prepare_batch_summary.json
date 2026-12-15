@@ -1,0 +1,11 @@
+{
+  "silver_total": 17802,
+  "after_bronze_description_join": 17802,
+  "after_description_dedup": 11636,
+  "duplicates_removed_by_description": 6166,
+  "batch_size": 150,
+  "published_at_max": "2024-09-14",
+  "published_at_min": "2024-09-14",
+  "first_vacancy_id": 107278833,
+  "last_vacancy_id": 103025765
+}

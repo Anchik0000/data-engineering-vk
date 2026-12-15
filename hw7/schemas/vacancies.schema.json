@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.local/schemas/vacancies.schema.json",
+  "title": "VacancyEvent",
+  "description": "Схема сообщения Топика 1 (vacancies): вакансия сегмента «Программист 1С» из слоя silver.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["vacancy_id", "name", "description", "sent_at"],
+  "properties": {
+    "vacancy_id": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Идентификатор вакансии на hh.ru; также используется как partition key в Kafka."
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Название вакансии."
+    },
+    "description": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Полный текст описания вакансии."
+    },
+    "sent_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Время отправки сообщения в топик (ingestion time) в формате ISO 8601."
+    }
+  }
+}

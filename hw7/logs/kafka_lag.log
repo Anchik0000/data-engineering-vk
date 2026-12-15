@@ -1,0 +1,308 @@
+﻿=== [2026-12-14T18:03:02+03:00] Snapshot #1 ===
+
+GROUP                  TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service-group vacancies       0          -               76              -               rdkafka-17f8c7b3-4f44-4bf2-ac3f-5c777fe0bb9f /172.21.0.1     rdkafka
+decision-service-group vacancies       1          2               74              72              rdkafka-17f8c7b3-4f44-4bf2-ac3f-5c777fe0bb9f /172.21.0.1     rdkafka
+
+GROUP              TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink-group answers         0          -               0               -               rdkafka-9a39b343-31dd-4f33-8972-5cb2632c43ae /172.21.0.1     rdkafka
+iceberg-sink-group answers         1          1               4               3               rdkafka-9a39b343-31dd-4f33-8972-5cb2632c43ae /172.21.0.1     rdkafka
+
+=== [2026-12-14T18:03:18+03:00] Snapshot #2 ===
+
+GROUP                  TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service-group vacancies       0          -               76              -               rdkafka-17f8c7b3-4f44-4bf2-ac3f-5c777fe0bb9f /172.21.0.1     rdkafka
+decision-service-group vacancies       1          12              74              62              rdkafka-17f8c7b3-4f44-4bf2-ac3f-5c777fe0bb9f /172.21.0.1     rdkafka
+
+GROUP              TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink-group answers         0          -               0               -               rdkafka-9a39b343-31dd-4f33-8972-5cb2632c43ae /172.21.0.1     rdkafka
+iceberg-sink-group answers         1          11              14              3               rdkafka-9a39b343-31dd-4f33-8972-5cb2632c43ae /172.21.0.1     rdkafka
+
+=== [2026-12-14T18:03:34+03:00] Snapshot #3 ===
+
+GROUP                  TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service-group vacancies       0          -               76              -               rdkafka-17f8c7b3-4f44-4bf2-ac3f-5c777fe0bb9f /172.21.0.1     rdkafka
+decision-service-group vacancies       1          23              74              51              rdkafka-17f8c7b3-4f44-4bf2-ac3f-5c777fe0bb9f /172.21.0.1     rdkafka
+
+GROUP              TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink-group answers         0          -               0               -               rdkafka-9a39b343-31dd-4f33-8972-5cb2632c43ae /172.21.0.1     rdkafka
+iceberg-sink-group answers         1          22              25              3               rdkafka-9a39b343-31dd-4f33-8972-5cb2632c43ae /172.21.0.1     rdkafka
+
+=== [2026-12-14T18:03:50+03:00] Snapshot #4 ===
+
+GROUP                  TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service-group vacancies       0          -               76              -               rdkafka-17f8c7b3-4f44-4bf2-ac3f-5c777fe0bb9f /172.21.0.1     rdkafka
+decision-service-group vacancies       1          34              74              40              rdkafka-17f8c7b3-4f44-4bf2-ac3f-5c777fe0bb9f /172.21.0.1     rdkafka
+
+GROUP              TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink-group answers         0          -               0               -               rdkafka-9a39b343-31dd-4f33-8972-5cb2632c43ae /172.21.0.1     rdkafka
+iceberg-sink-group answers         1          36              36              0               rdkafka-9a39b343-31dd-4f33-8972-5cb2632c43ae /172.21.0.1     rdkafka
+
+=== [2026-12-14T18:04:07+03:00] Snapshot #5 ===
+
+GROUP                  TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service-group vacancies       0          -               76              -               rdkafka-17f8c7b3-4f44-4bf2-ac3f-5c777fe0bb9f /172.21.0.1     rdkafka
+decision-service-group vacancies       1          45              74              29              rdkafka-17f8c7b3-4f44-4bf2-ac3f-5c777fe0bb9f /172.21.0.1     rdkafka
+
+GROUP              TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink-group answers         0          -               0               -               rdkafka-9a39b343-31dd-4f33-8972-5cb2632c43ae /172.21.0.1     rdkafka
+iceberg-sink-group answers         1          46              47              1               rdkafka-9a39b343-31dd-4f33-8972-5cb2632c43ae /172.21.0.1     rdkafka
+
+=== [2026-12-14T18:04:24+03:00] Snapshot #6 ===
+
+GROUP                  TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service-group vacancies       0          -               76              -               rdkafka-17f8c7b3-4f44-4bf2-ac3f-5c777fe0bb9f /172.21.0.1     rdkafka
+decision-service-group vacancies       1          55              74              19              rdkafka-17f8c7b3-4f44-4bf2-ac3f-5c777fe0bb9f /172.21.0.1     rdkafka
+
+GROUP              TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink-group answers         0          -               0               -               rdkafka-9a39b343-31dd-4f33-8972-5cb2632c43ae /172.21.0.1     rdkafka
+iceberg-sink-group answers         1          53              56              3               rdkafka-9a39b343-31dd-4f33-8972-5cb2632c43ae /172.21.0.1     rdkafka
+
+=== [2026-12-14T18:04:38+03:00] Snapshot #7 ===
+
+GROUP                  TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service-group vacancies       0          -               76              -               rdkafka-17f8c7b3-4f44-4bf2-ac3f-5c777fe0bb9f /172.21.0.1     rdkafka
+decision-service-group vacancies       1          65              74              9               rdkafka-17f8c7b3-4f44-4bf2-ac3f-5c777fe0bb9f /172.21.0.1     rdkafka
+
+GROUP              TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink-group answers         0          -               0               -               rdkafka-9a39b343-31dd-4f33-8972-5cb2632c43ae /172.21.0.1     rdkafka
+iceberg-sink-group answers         1          64              66              2               rdkafka-9a39b343-31dd-4f33-8972-5cb2632c43ae /172.21.0.1     rdkafka
+
+=== [2026-12-14T18:04:54+03:00] Snapshot #8 ===
+
+GROUP                  TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service-group vacancies       0          1               76              75              rdkafka-17f8c7b3-4f44-4bf2-ac3f-5c777fe0bb9f /172.21.0.1     rdkafka
+decision-service-group vacancies       1          74              74              0               rdkafka-17f8c7b3-4f44-4bf2-ac3f-5c777fe0bb9f /172.21.0.1     rdkafka
+
+GROUP              TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink-group answers         0          -               3               -               rdkafka-9a39b343-31dd-4f33-8972-5cb2632c43ae /172.21.0.1     rdkafka
+iceberg-sink-group answers         1          74              74              0               rdkafka-9a39b343-31dd-4f33-8972-5cb2632c43ae /172.21.0.1     rdkafka
+
+=== [2026-12-14T18:05:09+03:00] Snapshot #9 ===
+
+GROUP                  TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service-group vacancies       0          16              76              60              rdkafka-17f8c7b3-4f44-4bf2-ac3f-5c777fe0bb9f /172.21.0.1     rdkafka
+decision-service-group vacancies       1          74              74              0               rdkafka-17f8c7b3-4f44-4bf2-ac3f-5c777fe0bb9f /172.21.0.1     rdkafka
+
+GROUP              TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink-group answers         0          14              17              3               rdkafka-9a39b343-31dd-4f33-8972-5cb2632c43ae /172.21.0.1     rdkafka
+iceberg-sink-group answers         1          74              74              0               rdkafka-9a39b343-31dd-4f33-8972-5cb2632c43ae /172.21.0.1     rdkafka
+
+=== [2026-12-14T18:05:32+03:00] Snapshot #10 ===
+
+GROUP                  TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service-group vacancies       0          21              76              55              rdkafka-17f8c7b3-4f44-4bf2-ac3f-5c777fe0bb9f /172.21.0.1     rdkafka
+decision-service-group vacancies       1          74              74              0               rdkafka-17f8c7b3-4f44-4bf2-ac3f-5c777fe0bb9f /172.21.0.1     rdkafka
+
+GROUP              TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink-group answers         0          21              21              0               rdkafka-9a39b343-31dd-4f33-8972-5cb2632c43ae /172.21.0.1     rdkafka
+iceberg-sink-group answers         1          74              74              0               rdkafka-9a39b343-31dd-4f33-8972-5cb2632c43ae /172.21.0.1     rdkafka
+
+=== [2026-12-14T18:05:47+03:00] Snapshot #11 ===
+
+GROUP                  TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service-group vacancies       0          21              76              55              rdkafka-17f8c7b3-4f44-4bf2-ac3f-5c777fe0bb9f /172.21.0.1     rdkafka
+decision-service-group vacancies       1          74              74              0               rdkafka-17f8c7b3-4f44-4bf2-ac3f-5c777fe0bb9f /172.21.0.1     rdkafka
+
+GROUP              TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink-group answers         0          21              21              0               rdkafka-9a39b343-31dd-4f33-8972-5cb2632c43ae /172.21.0.1     rdkafka
+iceberg-sink-group answers         1          74              74              0               rdkafka-9a39b343-31dd-4f33-8972-5cb2632c43ae /172.21.0.1     rdkafka
+
+=== [2026-12-14T18:06:02+03:00] Snapshot #12 ===
+
+GROUP                  TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service-group vacancies       0          21              76              55              rdkafka-17f8c7b3-4f44-4bf2-ac3f-5c777fe0bb9f /172.21.0.1     rdkafka
+decision-service-group vacancies       1          74              74              0               rdkafka-17f8c7b3-4f44-4bf2-ac3f-5c777fe0bb9f /172.21.0.1     rdkafka
+
+GROUP              TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink-group answers         0          21              21              0               rdkafka-9a39b343-31dd-4f33-8972-5cb2632c43ae /172.21.0.1     rdkafka
+iceberg-sink-group answers         1          74              74              0               rdkafka-9a39b343-31dd-4f33-8972-5cb2632c43ae /172.21.0.1     rdkafka
+
+=== [2026-12-14T18:06:16+03:00] Snapshot #13 ===
+docker : 
+At C:\Users\LENOVO\Desktop\ITMO_labs\Data engineering vk\data-engineering-vk\hw7\scripts\03_monitor_lag.ps1:12 char:5
++     docker exec hh-kafka kafka-consumer-groups --bootstrap-server loc ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Consumer group 'decision-service-group' has no active members.
+
+GROUP                  TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+decision-service-group vacancies       0          21              76              55              -               -               -
+decision-service-group vacancies       1          74              74              0               -               -               -
+
+GROUP              TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink-group answers         0          21              21              0               rdkafka-9a39b343-31dd-4f33-8972-5cb2632c43ae /172.21.0.1     rdkafka
+iceberg-sink-group answers         1          74              74              0               rdkafka-9a39b343-31dd-4f33-8972-5cb2632c43ae /172.21.0.1     rdkafka
+
+=== [2026-12-14T18:06:31+03:00] Snapshot #14 ===
+docker : 
+At C:\Users\LENOVO\Desktop\ITMO_labs\Data engineering vk\data-engineering-vk\hw7\scripts\03_monitor_lag.ps1:12 char:5
++     docker exec hh-kafka kafka-consumer-groups --bootstrap-server loc ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Consumer group 'decision-service-group' has no active members.
+
+GROUP                  TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+decision-service-group vacancies       0          21              76              55              -               -               -
+decision-service-group vacancies       1          74              74              0               -               -               -
+
+GROUP              TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink-group answers         0          21              21              0               rdkafka-9a39b343-31dd-4f33-8972-5cb2632c43ae /172.21.0.1     rdkafka
+iceberg-sink-group answers         1          74              74              0               rdkafka-9a39b343-31dd-4f33-8972-5cb2632c43ae /172.21.0.1     rdkafka
+
+=== [2026-12-14T18:06:46+03:00] Snapshot #15 ===
+docker : 
+At C:\Users\LENOVO\Desktop\ITMO_labs\Data engineering vk\data-engineering-vk\hw7\scripts\03_monitor_lag.ps1:12 char:5
++     docker exec hh-kafka kafka-consumer-groups --bootstrap-server loc ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Consumer group 'decision-service-group' has no active members.
+
+GROUP                  TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+decision-service-group vacancies       0          21              76              55              -               -               -
+decision-service-group vacancies       1          74              74              0               -               -               -
+
+GROUP              TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink-group answers         0          21              21              0               rdkafka-9a39b343-31dd-4f33-8972-5cb2632c43ae /172.21.0.1     rdkafka
+iceberg-sink-group answers         1          74              74              0               rdkafka-9a39b343-31dd-4f33-8972-5cb2632c43ae /172.21.0.1     rdkafka
+
+=== [2026-12-14T18:07:01+03:00] Snapshot #16 ===
+docker : 
+At C:\Users\LENOVO\Desktop\ITMO_labs\Data engineering vk\data-engineering-vk\hw7\scripts\03_monitor_lag.ps1:12 char:5
++     docker exec hh-kafka kafka-consumer-groups --bootstrap-server loc ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Consumer group 'decision-service-group' has no active members.
+
+GROUP                  TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+decision-service-group vacancies       0          21              76              55              -               -               -
+decision-service-group vacancies       1          74              74              0               -               -               -
+
+GROUP              TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink-group answers         0          21              21              0               rdkafka-9a39b343-31dd-4f33-8972-5cb2632c43ae /172.21.0.1     rdkafka
+iceberg-sink-group answers         1          74              74              0               rdkafka-9a39b343-31dd-4f33-8972-5cb2632c43ae /172.21.0.1     rdkafka
+
+=== [2026-12-14T18:07:16+03:00] Snapshot #17 ===
+docker : 
+At C:\Users\LENOVO\Desktop\ITMO_labs\Data engineering vk\data-engineering-vk\hw7\scripts\03_monitor_lag.ps1:12 char:5
++     docker exec hh-kafka kafka-consumer-groups --bootstrap-server loc ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Consumer group 'decision-service-group' has no active members.
+
+GROUP                  TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+decision-service-group vacancies       0          21              76              55              -               -               -
+decision-service-group vacancies       1          74              74              0               -               -               -
+
+GROUP              TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink-group answers         0          21              21              0               rdkafka-9a39b343-31dd-4f33-8972-5cb2632c43ae /172.21.0.1     rdkafka
+iceberg-sink-group answers         1          74              74              0               rdkafka-9a39b343-31dd-4f33-8972-5cb2632c43ae /172.21.0.1     rdkafka
+
+=== [2026-12-14T18:07:30+03:00] Snapshot #18 ===
+docker : 
+At C:\Users\LENOVO\Desktop\ITMO_labs\Data engineering vk\data-engineering-vk\hw7\scripts\03_monitor_lag.ps1:12 char:5
++     docker exec hh-kafka kafka-consumer-groups --bootstrap-server loc ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Consumer group 'decision-service-group' has no active members.
+
+GROUP                  TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+decision-service-group vacancies       0          21              76              55              -               -               -
+decision-service-group vacancies       1          74              74              0               -               -               -
+
+GROUP              TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink-group answers         0          21              21              0               rdkafka-9a39b343-31dd-4f33-8972-5cb2632c43ae /172.21.0.1     rdkafka
+iceberg-sink-group answers         1          74              74              0               rdkafka-9a39b343-31dd-4f33-8972-5cb2632c43ae /172.21.0.1     rdkafka
+
+=== [2026-12-14T18:07:45+03:00] Snapshot #19 ===
+
+GROUP                  TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service-group vacancies       0          24              76              52              rdkafka-b6a3685a-fe3a-43a0-8307-f3ef6ec02c2b /172.21.0.1     rdkafka
+decision-service-group vacancies       1          74              74              0               rdkafka-b6a3685a-fe3a-43a0-8307-f3ef6ec02c2b /172.21.0.1     rdkafka
+
+GROUP              TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink-group answers         0          25              26              1               rdkafka-9a39b343-31dd-4f33-8972-5cb2632c43ae /172.21.0.1     rdkafka
+iceberg-sink-group answers         1          74              74              0               rdkafka-9a39b343-31dd-4f33-8972-5cb2632c43ae /172.21.0.1     rdkafka
+
+=== [2026-12-14T18:08:00+03:00] Snapshot #20 ===
+
+GROUP                  TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service-group vacancies       0          35              76              41              rdkafka-b6a3685a-fe3a-43a0-8307-f3ef6ec02c2b /172.21.0.1     rdkafka
+decision-service-group vacancies       1          74              74              0               rdkafka-b6a3685a-fe3a-43a0-8307-f3ef6ec02c2b /172.21.0.1     rdkafka
+
+GROUP              TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink-group answers         0          36              38              2               rdkafka-9a39b343-31dd-4f33-8972-5cb2632c43ae /172.21.0.1     rdkafka
+iceberg-sink-group answers         1          74              74              0               rdkafka-9a39b343-31dd-4f33-8972-5cb2632c43ae /172.21.0.1     rdkafka
+
+=== [2026-12-14T18:08:18+03:00] Snapshot #21 ===
+
+GROUP                  TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service-group vacancies       0          46              76              30              rdkafka-b6a3685a-fe3a-43a0-8307-f3ef6ec02c2b /172.21.0.1     rdkafka
+decision-service-group vacancies       1          74              74              0               rdkafka-b6a3685a-fe3a-43a0-8307-f3ef6ec02c2b /172.21.0.1     rdkafka
+
+GROUP              TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink-group answers         0          46              50              4               rdkafka-9a39b343-31dd-4f33-8972-5cb2632c43ae /172.21.0.1     rdkafka
+iceberg-sink-group answers         1          74              74              0               rdkafka-9a39b343-31dd-4f33-8972-5cb2632c43ae /172.21.0.1     rdkafka
+
+=== [2026-12-14T18:08:36+03:00] Snapshot #22 ===
+
+GROUP                  TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service-group vacancies       0          59              76              17              rdkafka-b6a3685a-fe3a-43a0-8307-f3ef6ec02c2b /172.21.0.1     rdkafka
+decision-service-group vacancies       1          74              74              0               rdkafka-b6a3685a-fe3a-43a0-8307-f3ef6ec02c2b /172.21.0.1     rdkafka
+
+GROUP              TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink-group answers         0          60              62              2               rdkafka-9a39b343-31dd-4f33-8972-5cb2632c43ae /172.21.0.1     rdkafka
+iceberg-sink-group answers         1          74              74              0               rdkafka-9a39b343-31dd-4f33-8972-5cb2632c43ae /172.21.0.1     rdkafka
+
+=== [2026-12-14T18:08:55+03:00] Snapshot #23 ===
+
+GROUP                  TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service-group vacancies       0          71              76              5               rdkafka-b6a3685a-fe3a-43a0-8307-f3ef6ec02c2b /172.21.0.1     rdkafka
+decision-service-group vacancies       1          74              74              0               rdkafka-b6a3685a-fe3a-43a0-8307-f3ef6ec02c2b /172.21.0.1     rdkafka
+
+GROUP              TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink-group answers         0          71              73              2               rdkafka-9a39b343-31dd-4f33-8972-5cb2632c43ae /172.21.0.1     rdkafka
+iceberg-sink-group answers         1          74              74              0               rdkafka-9a39b343-31dd-4f33-8972-5cb2632c43ae /172.21.0.1     rdkafka
+
+=== [2026-12-14T18:09:12+03:00] Snapshot #24 ===
+
+GROUP                  TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service-group vacancies       0          76              76              0               rdkafka-b6a3685a-fe3a-43a0-8307-f3ef6ec02c2b /172.21.0.1     rdkafka
+decision-service-group vacancies       1          74              74              0               rdkafka-b6a3685a-fe3a-43a0-8307-f3ef6ec02c2b /172.21.0.1     rdkafka
+
+GROUP              TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink-group answers         0          76              76              0               rdkafka-9a39b343-31dd-4f33-8972-5cb2632c43ae /172.21.0.1     rdkafka
+iceberg-sink-group answers         1          74              74              0               rdkafka-9a39b343-31dd-4f33-8972-5cb2632c43ae /172.21.0.1     rdkafka
+
+=== [2026-12-14T18:09:30+03:00] Snapshot #25 ===
+
+GROUP                  TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service-group vacancies       0          76              76              0               rdkafka-b6a3685a-fe3a-43a0-8307-f3ef6ec02c2b /172.21.0.1     rdkafka
+decision-service-group vacancies       1          74              74              0               rdkafka-b6a3685a-fe3a-43a0-8307-f3ef6ec02c2b /172.21.0.1     rdkafka
+
+GROUP              TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink-group answers         0          76              76              0               rdkafka-9a39b343-31dd-4f33-8972-5cb2632c43ae /172.21.0.1     rdkafka
+iceberg-sink-group answers         1          74              74              0               rdkafka-9a39b343-31dd-4f33-8972-5cb2632c43ae /172.21.0.1     rdkafka
+
+=== [2026-12-14T18:09:50+03:00] Snapshot #26 ===
+
+GROUP                  TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-service-group vacancies       0          76              76              0               rdkafka-b6a3685a-fe3a-43a0-8307-f3ef6ec02c2b /172.21.0.1     rdkafka
+decision-service-group vacancies       1          74              74              0               rdkafka-b6a3685a-fe3a-43a0-8307-f3ef6ec02c2b /172.21.0.1     rdkafka
+
+GROUP              TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+iceberg-sink-group answers         0          76              76              0               rdkafka-9a39b343-31dd-4f33-8972-5cb2632c43ae /172.21.0.1     rdkafka
+iceberg-sink-group answers         1          74              74              0               rdkafka-9a39b343-31dd-4f33-8972-5cb2632c43ae /172.21.0.1     rdkafka
+

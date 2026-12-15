@@ -1,0 +1,8 @@
+2026-12-14 18:03:00,944 | INFO | Загружено 150 вакансий из C:\Users\LENOVO\Desktop\ITMO_labs\Data engineering vk\data-engineering-vk\hw7\data\vacancies_batch.jsonl
+2026-12-14 18:03:01,507 | INFO | Доставлено 25/150 | topic=vacancies partition=1 offset=24 key=106821566
+2026-12-14 18:03:01,508 | INFO | Доставлено 50/150 | topic=vacancies partition=1 offset=49 key=106386161
+2026-12-14 18:03:01,516 | INFO | Доставлено 75/150 | topic=vacancies partition=0 offset=0 key=107278833
+2026-12-14 18:03:01,516 | INFO | Доставлено 100/150 | topic=vacancies partition=0 offset=25 key=106672743
+2026-12-14 18:03:01,517 | INFO | Доставлено 125/150 | topic=vacancies partition=0 offset=50 key=106370522
+2026-12-14 18:03:01,517 | INFO | Доставлено 150/150 | topic=vacancies partition=0 offset=75 key=103025765
+2026-12-14 18:03:01,517 | INFO | Отправка завершена: 150 вакансий за 0.57 с (263.7 сообщ/с)

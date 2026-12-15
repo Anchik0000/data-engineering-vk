@@ -1,0 +1,28 @@
+{
+  "expected_count": 150,
+  "actual_count": 150,
+  "missing_count": 0,
+  "duplicates_count": 0,
+  "columns": [
+    "vacancy_id",
+    "grade",
+    "work_format",
+    "model",
+    "answered_at"
+  ],
+  "grade_distribution": {
+    "unknown": 107,
+    "lead": 18,
+    "junior": 15,
+    "middle": 8,
+    "senior": 2
+  },
+  "work_format_distribution": {
+    "гибрид": 57,
+    "удалённо": 34,
+    "офис": 33,
+    "не указано": 26
+  },
+  "iceberg_snapshots_count": 45,
+  "export_csv": "C:\\Users\\LENOVO\\Desktop\\ITMO_labs\\Data engineering vk\\data-engineering-vk\\hw7\\output\\vacancy_answers_1c.csv"
+}

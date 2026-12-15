@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.local/schemas/answers.schema.json",
+  "title": "VacancyAnswerEvent",
+  "description": "Схема сообщения Топика 2 (answers): результат классификации вакансии.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["vacancy_id", "grade", "work_format", "model", "answered_at"],
+  "properties": {
+    "vacancy_id": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Идентификатор вакансии; совпадает с полем из Топика 1."
+    },
+    "grade": {
+      "type": "string",
+      "enum": ["junior", "middle", "senior", "lead", "unknown"],
+      "description": "Определённый грейд специалиста (unknown допускается в Regex-режиме)."
+    },
+    "work_format": {
+      "type": "string",
+      "enum": ["офис", "гибрид", "удалённо", "не указано"],
+      "description": "Определённый формат работы."
+    },
+    "model": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Название использованной модели / классификатора."
+    },
+    "answered_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Время ответа (processing time) в формате ISO 8601."
+    }
+  }
+}

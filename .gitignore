@@ -7,4 +7,6 @@ it_vacancies_2024.csv
 *.out
 *.toc
 hw6/.venv/
+hw7/.venv/
+hw7/kafka-data/
 **/.ipynb_checkpoints/

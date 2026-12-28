@@ -1,0 +1,67 @@
+== Physical Plan ==
+AdaptiveSparkPlan (11)
++- ObjectHashAggregate (10)
+   +- Exchange (9)
+      +- ObjectHashAggregate (8)
+         +- Project (7)
+            +- Generate (6)
+               +- Filter (5)
+                  +- InMemoryTableScan (1)
+                        +- InMemoryRelation (2)
+                              +- * ColumnarToRow (4)
+                                 +- Scan parquet  (3)
+
+
+(1) InMemoryTableScan
+Output [2]: [skills#2, salary_net#3]
+Arguments: [skills#2, salary_net#3], [(size(skills#2, true) >= 2)]
+
+(2) InMemoryRelation
+Arguments: [skills#2, salary_net#3], CachedRDDBuilder(org.apache.spark.sql.execution.columnar.DefaultCachedBatchSerializer@7c327592,StorageLevel(disk, memory, 1 replicas),*(1) ColumnarToRow
++- FileScan parquet [skills#2,salary_net#3] Batched: true, DataFilters: [], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/C:/Users/LENOVO/AppData/Local/Temp/rk_spark_1i2q0y98/silver_1c.p..., PartitionFilters: [], PushedFilters: [], ReadSchema: struct<skills:array<string>,salary_net:double>
+,None)
+
+(3) Scan parquet 
+Output [2]: [skills#2, salary_net#3]
+Batched: true
+Location: InMemoryFileIndex [file:/C:/Users/LENOVO/AppData/Local/Temp/rk_spark_1i2q0y98/silver_1c.parquet]
+ReadSchema: struct<skills:array<string>,salary_net:double>
+
+(4) ColumnarToRow [codegen id : 1]
+Input [2]: [skills#2, salary_net#3]
+
+(5) Filter
+Input [2]: [skills#2, salary_net#3]
+Condition : (size(skills#2, true) >= 2)
+
+(6) Generate
+Input [2]: [skills#2, salary_net#3]
+Arguments: explode(flatten(transform(sequence(0, (size(skills#2, true) - 2), None, Some(Asia/Yakutsk)), lambdafunction(transform(sequence((lambda x_2#123 + 1), (size(skills#2, true) - 1), None, Some(Asia/Yakutsk)), lambdafunction(concat_ws( + , skills#2[lambda x_2#123], skills#2[lambda x_3#124]), lambda x_3#124, false)), lambda x_2#123, false)))), [salary_net#3], false, [skill_pair#125]
+
+(7) Project
+Output [2]: [skill_pair#125, salary_net#3]
+Input [2]: [salary_net#3, skill_pair#125]
+
+(8) ObjectHashAggregate
+Input [2]: [skill_pair#125, salary_net#3]
+Keys [1]: [skill_pair#125]
+Functions [3]: [partial_count(1), partial_count(salary_net#3), partial_percentile(salary_net#3, 0.5, 1, 0, 0, false)]
+Aggregate Attributes [3]: [count#171L, count#172L, buf#173]
+Results [4]: [skill_pair#125, count#174L, count#175L, buf#176]
+
+(9) Exchange
+Input [4]: [skill_pair#125, count#174L, count#175L, buf#176]
+Arguments: hashpartitioning(skill_pair#125, 16), ENSURE_REQUIREMENTS, [plan_id=179]
+
+(10) ObjectHashAggregate
+Input [4]: [skill_pair#125, count#174L, count#175L, buf#176]
+Keys [1]: [skill_pair#125]
+Functions [3]: [count(1), count(salary_net#3), percentile(salary_net#3, 0.5, 1, 0, 0, false)]
+Aggregate Attributes [3]: [count(1)#130L, count(salary_net#3)#132L, percentile(salary_net#3, 0.5, 1, 0, 0, false)#135]
+Results [4]: [skill_pair#125, count(1)#130L AS vacancies_count#131L, count(salary_net#3)#132L AS salary_vacancies_count#133L, CASE WHEN (count(salary_net#3)#132L >= 10) THEN round(percentile(salary_net#3, 0.5, 1, 0, 0, false)#135, 2) END AS median_salary#136]
+
+(11) AdaptiveSparkPlan
+Output [4]: [skill_pair#125, vacancies_count#131L, salary_vacancies_count#133L, median_salary#136]
+Arguments: isFinalPlan=false
+
+

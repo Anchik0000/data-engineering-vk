@@ -1,0 +1,11 @@
+== Physical Plan ==
+AdaptiveSparkPlan isFinalPlan=false
++- ObjectHashAggregate(keys=[skill_pair#19], functions=[count(1), count(salary_net#3), percentile(salary_net#3, 0.5, 1, 0, 0, false)])
+   +- Exchange hashpartitioning(skill_pair#19, 16), ENSURE_REQUIREMENTS, [plan_id=56]
+      +- ObjectHashAggregate(keys=[skill_pair#19], functions=[partial_count(1), partial_count(salary_net#3), partial_percentile(salary_net#3, 0.5, 1, 0, 0, false)])
+         +- Project [skill_pair#19, salary_net#3]
+            +- Generate explode(flatten(transform(sequence(0, (size(skills#2, true) - 2), None, Some(Asia/Yakutsk)), lambdafunction(transform(sequence((lambda x_0#17 + 1), (size(skills#2, true) - 1), None, Some(Asia/Yakutsk)), lambdafunction(concat_ws( + , skills#2[lambda x_0#17], skills#2[lambda x_1#18]), lambda x_1#18, false)), lambda x_0#17, false)))), [salary_net#3], false, [skill_pair#19]
+               +- Filter (size(skills#2, true) >= 2)
+                  +- FileScan parquet [skills#2,salary_net#3] Batched: true, DataFilters: [(size(skills#2, true) >= 2)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/C:/Users/LENOVO/AppData/Local/Temp/rk_spark_1i2q0y98/silver_1c.p..., PartitionFilters: [], PushedFilters: [], ReadSchema: struct<skills:array<string>,salary_net:double>
+
+

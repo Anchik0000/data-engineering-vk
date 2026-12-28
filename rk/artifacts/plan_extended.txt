@@ -1,0 +1,34 @@
+== Parsed Logical Plan ==
+'Aggregate ['skill_pair], ['skill_pair, cast(count(1) as bigint) AS vacancies_count#25L, cast(count('salary_net) as bigint) AS salary_vacancies_count#27, CASE WHEN (count('salary_net) >= 10) THEN round(median('salary_net), 2) ELSE cast(null as double) END AS median_salary#30]
++- Project [skill_pair#19, salary_net#3]
+   +- Generate explode(flatten(transform(sequence(0, (size(skills#2, true) - 2), None, Some(Asia/Yakutsk)), lambdafunction(transform(sequence((lambda x_0#17 + 1), (size(skills#2, true) - 1), None, Some(Asia/Yakutsk)), lambdafunction(concat_ws( + , skills#2[lambda x_0#17], skills#2[lambda x_1#18]), lambda x_1#18, false)), lambda x_0#17, false)))), false, [skill_pair#19]
+      +- Project [skills#2, salary_net#3]
+         +- Filter (size(skills#2, true) >= 2)
+            +- Relation [skills#2,salary_net#3] parquet
+
+== Analyzed Logical Plan ==
+skill_pair: string, vacancies_count: bigint, salary_vacancies_count: bigint, median_salary: double
+Aggregate [skill_pair#19], [skill_pair#19, cast(count(1) as bigint) AS vacancies_count#25L, cast(count(salary_net#3) as bigint) AS salary_vacancies_count#27L, CASE WHEN (count(salary_net#3) >= cast(10 as bigint)) THEN round(median(salary_net#3), 2) ELSE cast(null as double) END AS median_salary#30]
++- Project [skill_pair#19, salary_net#3]
+   +- Generate explode(flatten(transform(sequence(0, (size(skills#2, true) - 2), None, Some(Asia/Yakutsk)), lambdafunction(transform(sequence((lambda x_0#17 + 1), (size(skills#2, true) - 1), None, Some(Asia/Yakutsk)), lambdafunction(concat_ws( + , skills#2[lambda x_0#17], skills#2[lambda x_1#18]), lambda x_1#18, false)), lambda x_0#17, false)))), false, [skill_pair#19]
+      +- Project [skills#2, salary_net#3]
+         +- Filter (size(skills#2, true) >= 2)
+            +- Relation [skills#2,salary_net#3] parquet
+
+== Optimized Logical Plan ==
+Aggregate [skill_pair#19], [skill_pair#19, count(1) AS vacancies_count#25L, count(salary_net#3) AS salary_vacancies_count#27L, CASE WHEN (count(salary_net#3) >= 10) THEN round(percentile(salary_net#3, 0.5, 1, 0, 0, false), 2) END AS median_salary#30]
++- Project [skill_pair#19, salary_net#3]
+   +- Generate explode(flatten(transform(sequence(0, (size(skills#2, true) - 2), None, Some(Asia/Yakutsk)), lambdafunction(transform(sequence((lambda x_0#17 + 1), (size(skills#2, true) - 1), None, Some(Asia/Yakutsk)), lambdafunction(concat_ws( + , skills#2[lambda x_0#17], skills#2[lambda x_1#18]), lambda x_1#18, false)), lambda x_0#17, false)))), [0], false, [skill_pair#19]
+      +- Filter (size(skills#2, true) >= 2)
+         +- Relation [skills#2,salary_net#3] parquet
+
+== Physical Plan ==
+AdaptiveSparkPlan isFinalPlan=false
++- ObjectHashAggregate(keys=[skill_pair#19], functions=[count(1), count(salary_net#3), percentile(salary_net#3, 0.5, 1, 0, 0, false)], output=[skill_pair#19, vacancies_count#25L, salary_vacancies_count#27L, median_salary#30])
+   +- Exchange hashpartitioning(skill_pair#19, 16), ENSURE_REQUIREMENTS, [plan_id=56]
+      +- ObjectHashAggregate(keys=[skill_pair#19], functions=[partial_count(1), partial_count(salary_net#3), partial_percentile(salary_net#3, 0.5, 1, 0, 0, false)], output=[skill_pair#19, count#38L, count#39L, buf#40])
+         +- Project [skill_pair#19, salary_net#3]
+            +- Generate explode(flatten(transform(sequence(0, (size(skills#2, true) - 2), None, Some(Asia/Yakutsk)), lambdafunction(transform(sequence((lambda x_0#17 + 1), (size(skills#2, true) - 1), None, Some(Asia/Yakutsk)), lambdafunction(concat_ws( + , skills#2[lambda x_0#17], skills#2[lambda x_1#18]), lambda x_1#18, false)), lambda x_0#17, false)))), [salary_net#3], false, [skill_pair#19]
+               +- Filter (size(skills#2, true) >= 2)
+                  +- FileScan parquet [skills#2,salary_net#3] Batched: true, DataFilters: [(size(skills#2, true) >= 2)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[file:/C:/Users/LENOVO/AppData/Local/Temp/rk_spark_1i2q0y98/silver_1c.p..., PartitionFilters: [], PushedFilters: [], ReadSchema: struct<skills:array<string>,salary_net:double>
+

@@ -1,0 +1,52 @@
+== Physical Plan ==
+AdaptiveSparkPlan (8)
++- ObjectHashAggregate (7)
+   +- Exchange (6)
+      +- ObjectHashAggregate (5)
+         +- Project (4)
+            +- Generate (3)
+               +- Filter (2)
+                  +- Scan parquet  (1)
+
+
+(1) Scan parquet 
+Output [2]: [skills#2, salary_net#3]
+Batched: true
+Location: InMemoryFileIndex [file:/C:/Users/LENOVO/AppData/Local/Temp/rk_spark_1i2q0y98/silver_1c.parquet]
+ReadSchema: struct<skills:array<string>,salary_net:double>
+
+(2) Filter
+Input [2]: [skills#2, salary_net#3]
+Condition : (size(skills#2, true) >= 2)
+
+(3) Generate
+Input [2]: [skills#2, salary_net#3]
+Arguments: explode(flatten(transform(sequence(0, (size(skills#2, true) - 2), None, Some(Asia/Yakutsk)), lambdafunction(transform(sequence((lambda x_0#17 + 1), (size(skills#2, true) - 1), None, Some(Asia/Yakutsk)), lambdafunction(concat_ws( + , skills#2[lambda x_0#17], skills#2[lambda x_1#18]), lambda x_1#18, false)), lambda x_0#17, false)))), [salary_net#3], false, [skill_pair#19]
+
+(4) Project
+Output [2]: [skill_pair#19, salary_net#3]
+Input [2]: [salary_net#3, skill_pair#19]
+
+(5) ObjectHashAggregate
+Input [2]: [skill_pair#19, salary_net#3]
+Keys [1]: [skill_pair#19]
+Functions [3]: [partial_count(1), partial_count(salary_net#3), partial_percentile(salary_net#3, 0.5, 1, 0, 0, false)]
+Aggregate Attributes [3]: [count#35L, count#36L, buf#37]
+Results [4]: [skill_pair#19, count#38L, count#39L, buf#40]
+
+(6) Exchange
+Input [4]: [skill_pair#19, count#38L, count#39L, buf#40]
+Arguments: hashpartitioning(skill_pair#19, 16), ENSURE_REQUIREMENTS, [plan_id=56]
+
+(7) ObjectHashAggregate
+Input [4]: [skill_pair#19, count#38L, count#39L, buf#40]
+Keys [1]: [skill_pair#19]
+Functions [3]: [count(1), count(salary_net#3), percentile(salary_net#3, 0.5, 1, 0, 0, false)]
+Aggregate Attributes [3]: [count(1)#24L, count(salary_net#3)#26L, percentile(salary_net#3, 0.5, 1, 0, 0, false)#29]
+Results [4]: [skill_pair#19, count(1)#24L AS vacancies_count#25L, count(salary_net#3)#26L AS salary_vacancies_count#27L, CASE WHEN (count(salary_net#3)#26L >= 10) THEN round(percentile(salary_net#3, 0.5, 1, 0, 0, false)#29, 2) END AS median_salary#30]
+
+(8) AdaptiveSparkPlan
+Output [4]: [skill_pair#19, vacancies_count#25L, salary_vacancies_count#27L, median_salary#30]
+Arguments: isFinalPlan=false
+
+

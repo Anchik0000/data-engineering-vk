@@ -1,0 +1,7 @@
+networkx>=3.2
+matplotlib>=3.8.0
+pandas>=2.2.0
+numpy>=1.26.0
+jupyter>=1.1.0
+ipykernel>=6.29.0
+nbconvert>=7.16.0
